@@ -1,32 +1,26 @@
 #EXTM3U
-#EXTINF:-1 group-title="电视台",华视22
-https://litv.goiptv.de5.net/litv.php?id=4gtv-4gtv041
+
 
 #EXTINF:-1 group-title="电视台",华视
-http://1173805384.uttcare.com:5678/litv.php?id=hshd2
+http://211.72.174.95:8114/0.ts
 
 
 #EXTINF:-1 group-title="电视台",华视1
 rtmp://f13h.mine.nu/sat/tv111
 rtmp://220.130.201.73/sat/tv111
 
-#EXTINF:-1 group-title="电视台",华视2
-http://51.89.166.17:3002/index.php?id=ctshd_twn
-https://tzh911.qzz.io/play-smt.php?id=ctshd_twn
 
-#EXTINF:-1 group-title="电视台",东森综合
-https://tzh911.qzz.io/play-smt.php?id=ettvzhonghe
-http://51.89.166.17:3002/index.php?id=ettvzhonghe
 
-#EXTINF:-1 group-title="电视台",纬来日本
-https://tzh911.qzz.io/play-smt.php?id=videolandjapan
-http://51.89.166.17:3002/index.php?id=videolandjapan
-rtmp://f13h.mine.nu/sat/tv771
+
+
 
 #EXTINF:-1 group-title="电视台",纬来体育
-https://tzh911.qzz.io/play-smt.php?id=videolandsport
-http://51.89.166.17:3002/index.php?id=videolandsport
+https://hlsz.yjjcfw.com/live/vl.m3u8?expire=1786948372&sign=2e4a56b89fe644db147552011f972714
 rtmp://f13h.mine.nu/sat/tv721
+
+
+#EXTINF:-1 group-title="电视台",纬来日本
+rtmp://f13h.mine.nu/sat/tv771
 
 #EXTINF:-1 group-title="电视台",纬来育乐
 rtmp://f13h.mine.nu/sat/tv701
